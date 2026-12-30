@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.antoncampen/events-scraper-luma-eventbrite-meetup",
+  "title": "Events Scraper: Luma, Eventbrite & Meetup",
+  "description": "Events from Luma, Eventbrite and Meetup in one schema, duplicates merged, monitor mode for new ones",
+  "repository": {
+    "url": "https://github.com/antoncampen/events-scraper-luma-eventbrite-meetup",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/antoncampen/events-scraper-luma-eventbrite-meetup",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=antoncampen/events-scraper-luma-eventbrite-meetup",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token: \"Bearer <your Apify API token>\" (Apify Console > Settings > API & Integrations). Clients that support OAuth can omit it.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
